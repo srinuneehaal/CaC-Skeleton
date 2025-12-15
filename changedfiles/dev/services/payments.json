@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "scope": "dev"
+  },
+  "resources": [
+    {
+      "id": "payments-api",
+      "type": "service",
+      "properties": {
+        "image": "payments:1.1.0",
+        "replicas": 3
+      }
+    }
+  ]
+}

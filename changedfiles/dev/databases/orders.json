@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "scope": "dev"
+  },
+  "resources": [
+    {
+      "id": "orders-db",
+      "type": "database",
+      "properties": {
+        "engine": "postgres",
+        "version": "16",
+        "storageGb": 20
+      }
+    }
+  ]
+}

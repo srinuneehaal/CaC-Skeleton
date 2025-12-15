@@ -1,0 +1,32 @@
+{
+  "metadata" : {
+    "version" : 2,
+    "updatedAt" : "2025-12-14T01:14:58.787557900Z"
+  },
+  "resources" : [ {
+    "category" : "SERVICE",
+    "scope" : "dev",
+    "spec" : {
+      "id" : "payments-api",
+      "type" : "service",
+      "properties" : {
+        "image" : "payments:1.1.0",
+        "replicas" : 3
+      },
+      "metadata" : { }
+    }
+  }, {
+    "category" : "DATABASE",
+    "scope" : "dev",
+    "spec" : {
+      "id" : "orders-db",
+      "type" : "database",
+      "properties" : {
+        "engine" : "postgres",
+        "version" : "16",
+        "storageGb" : 20
+      },
+      "metadata" : { }
+    }
+  } ]
+}
